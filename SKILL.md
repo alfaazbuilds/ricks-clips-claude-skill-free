@@ -3582,3 +3582,8 @@ export const SCIENTIST_RULES=[
 ];
 
 ```
+
+## Public Drive Assets
+
+Follow this public Drive assets link for SFX, music, and transitions: https://drive.google.com/drive/folders/17k2G2CuApBkVSMKY0UUhKeVnrvhgLtgj
+
